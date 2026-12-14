@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="KingV — Legendary of Darkness เว็บไซต์แสดงผลงานและตัวตนของผู้ครองความมืด">
+  <meta name="theme-color" content="#07060d">
+  <title>KingV | Legendary of Darkness</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Kanit:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- พื้นหลังดวงดาว -->
+  <canvas id="stars" aria-hidden="true"></canvas>
+  <div class="vignette" aria-hidden="true"></div>
+
+  <!-- ===== เมนูนำทาง ===== -->
+  <header class="nav" id="nav">
+    <a href="#home" class="logo">King<span>V</span></a>
+    <button class="nav-toggle" id="navToggle" aria-label="เปิดเมนู" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-links" id="navLinks">
+      <a href="#about">เกี่ยวกับ</a>
+      <a href="#skills">ทักษะ</a>
+      <a href="#projects">ผลงาน</a>
+      <a href="#contact" class="nav-cta">ติดต่อ</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="home">
+      <div class="hero-inner">
+        <p class="eyebrow reveal">ยินดีต้อนรับสู่อาณาจักรแห่งความมืด</p>
+        <h1 class="title reveal">KING <span class="glow">V</span></h1>
+        <p class="subtitle reveal">Legendary of Darkness</p>
+        <p class="typing reveal">ฉันคือ <strong id="typed"></strong><span class="cursor">|</span></p>
+        <div class="hero-actions reveal">
+          <a href="#projects" class="btn btn-primary">ดูผลงาน</a>
+          <a href="#contact" class="btn btn-ghost">ติดต่อฉัน</a>
+        </div>
+      </div>
+      <a href="#about" class="scroll-hint" aria-label="เลื่อนลง"><span></span></a>
+    </section>
+
+    <!-- ===== เกี่ยวกับ ===== -->
+    <section class="section" id="about">
+      <div class="container">
+        <h2 class="section-title reveal"><small>01</small> เกี่ยวกับฉัน</h2>
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <p>ฉันคือ <strong>KingV</strong> ผู้ที่หลงใหลในโลกแห่งความมืดและความลึกลับ
+              ชอบสร้างสรรค์สิ่งใหม่ ๆ ทั้งงานดีไซน์ เกม และเว็บไซต์
+              ทุกผลงานถูกสร้างขึ้นด้วยความตั้งใจและสไตล์ที่เป็นของตัวเอง</p>
+            <p>เว็บไซต์นี้คือพื้นที่รวบรวมผลงาน แรงบันดาลใจ และเรื่องราวบนเส้นทางของฉัน
+              ขอบคุณที่แวะเข้ามาเยี่ยมชมอาณาจักรแห่งนี้</p>
+          </div>
+          <div class="stats reveal">
+            <div class="stat"><b data-count="3">0</b><span>ปีประสบการณ์</span></div>
+            <div class="stat"><b data-count="12">0</b><span>ผลงาน</span></div>
+            <div class="stat"><b data-count="99">0</b><span>แรงบันดาลใจ</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ทักษะ ===== -->
+    <section class="section" id="skills">
+      <div class="container">
+        <h2 class="section-title reveal"><small>02</small> ทักษะ</h2>
+        <div class="skills-grid">
+          <article class="card skill reveal">
+            <h3>ออกแบบกราฟิก</h3>
+            <div class="bar"><i data-level="85"></i></div>
+            <span class="pct">85%</span>
+          </article>
+          <article class="card skill reveal">
+            <h3>พัฒนาเว็บไซต์</h3>
+            <div class="bar"><i data-level="75"></i></div>
+            <span class="pct">75%</span>
+          </article>
+          <article class="card skill reveal">
+            <h3>ตัดต่อวิดีโอ</h3>
+            <div class="bar"><i data-level="70"></i></div>
+            <span class="pct">70%</span>
+          </article>
+          <article class="card skill reveal">
+            <h3>เกมและครีเอทีฟ</h3>
+            <div class="bar"><i data-level="90"></i></div>
+            <span class="pct">90%</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ผลงาน ===== -->
+    <section class="section" id="projects">
+      <div class="container">
+        <h2 class="section-title reveal"><small>03</small> ผลงาน</h2>
+        <div class="projects-grid">
+          <article class="card project reveal">
+            <div class="thumb t1"><span>I</span></div>
+            <div class="project-body">
+              <h3>Shadow Realm</h3>
+              <p>โปรเจกต์ธีมโลกแห่งเงามืด รวมงานดีไซน์และคอนเซปต์ตัวละคร</p>
+              <div class="tags"><span>ดีไซน์</span><span>คอนเซปต์</span></div>
+            </div>
+          </article>
+          <article class="card project reveal">
+            <div class="thumb t2"><span>II</span></div>
+            <div class="project-body">
+              <h3>Crimson Crown</h3>
+              <p>ชุดงานกราฟิกมงกุฎสีเลือด สไตล์ดาร์กแฟนตาซีสุดขลัง</p>
+              <div class="tags"><span>กราฟิก</span><span>แฟนตาซี</span></div>
+            </div>
+          </article>
+          <article class="card project reveal">
+            <div class="thumb t3"><span>III</span></div>
+            <div class="project-body">
+              <h3>Night Chronicle</h3>
+              <p>เว็บไซต์และบันทึกเรื่องราวแห่งราตรี เล่าผ่านภาพและตัวอักษร</p>
+              <div class="tags"><span>เว็บไซต์</span><span>เรื่องราว</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ติดต่อ ===== -->
+    <section class="section" id="contact">
+      <div class="container">
+        <h2 class="section-title reveal"><small>04</small> ติดต่อ</h2>
+        <p class="contact-lead reveal">อยากร่วมงาน หรือแค่อยากทักทาย เลือกช่องทางที่สะดวกได้เลย</p>
+        <div class="contact-grid">
+          <a class="card contact reveal" href="https://github.com/mrleokung" target="_blank" rel="noopener">
+            <b>GitHub</b><span>mrleokung</span>
+          </a>
+          <a class="card contact reveal" href="#" target="_blank" rel="noopener">
+            <b>Facebook</b><span>ใส่ลิงก์ของคุณ</span>
+          </a>
+          <a class="card contact reveal" href="#" target="_blank" rel="noopener">
+            <b>Discord</b><span>ใส่ชื่อของคุณ</span>
+          </a>
+          <a class="card contact reveal" href="mailto:you@example.com">
+            <b>อีเมล</b><span>you@example.com</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p>&copy; <span id="year">2026</span> KingV — Legendary of Darkness. สงวนลิขสิทธิ์</p>
+  </footer>
+
+  <button class="to-top" id="toTop" aria-label="กลับขึ้นด้านบน">&#8593;</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
